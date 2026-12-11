@@ -1,0 +1,8 @@
+{
+  "confidence_threshold": 0.35,
+  "temporal_window": 5,
+  "temporal_threshold": 0.6,
+  "required_ppe": [
+    "helmet"
+  ]
+}
