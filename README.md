@@ -436,5 +436,5 @@ This project is built for educational and interview demonstration purposes.
 ---
 
 <div align="center">
-<strong>ANZEN</strong> — 安全 — Safety...
+<strong>ANZEN</strong> — 安全 — Safety..
 </div>
