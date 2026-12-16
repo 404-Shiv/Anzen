@@ -431,7 +431,7 @@ python -m pytest backend/tests/test_analytics.py -v
 
 ## License
 
-This project is built for educational and interview demonstration purposes....
+This project is built for educational and interview demonstration purposes.
 
 ---
 
